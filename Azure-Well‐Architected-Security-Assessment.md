@@ -64,6 +64,10 @@ Here’s a breakdown of what a **Well-Architected Security Assessment** looks li
 
 ---
 
-## Azure Architecture Center
+# Azure Architecture Center
 
 [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/?wt.mc_id=searchAPI_azureportal_inproduct_rmskilling&sessionId=7f6ac1eaadc847189b110e974164f873)
+
+# Azure Well-Architected Framework
+
+[Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/?wt.mc_id=searchAPI_azureportal_inproduct_rmskilling&sessionId=7f6ac1eaadc847189b110e974164f873)
