@@ -42,3 +42,8 @@ The Microsoft cloud security benchmark (MCSB) includes a collection of high-impa
 ## Azure Portal Defender for Cloud
 
 <img width="1226" height="997" alt="defender-for-cloud-search" src="https://github.com/user-attachments/assets/93127eb2-4bd6-4f00-a6d2-9acbb597bb90" />
+
+## Azure Cloud Security Benchmark
+
+<img width="667" height="337" alt="mcsb-vs-other-frameworks" src="https://github.com/user-attachments/assets/32b707e0-fe6e-43b8-b671-0015962ae60c" />
+
