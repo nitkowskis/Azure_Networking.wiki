@@ -5,3 +5,6 @@
 
 ## Microsoft Defender for Cloud documentation
 [Microsoft Defender for Cloud documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
+
+## Azure Monitor documentation
+[Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
