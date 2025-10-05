@@ -9,6 +9,16 @@
 ## Azure Monitor documentation
 [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
 
+When you have critical applications and business processes that rely on Azure resources, you want to monitor those resources for their availability, performance, and operation. Azure Monitor is a full-stack monitoring service that provides a complete set of features to monitor your Azure resources. You can also use Azure Monitor to monitor resources in other clouds and on-premises.
+
+In this article, you learn about:
+
+    Menu options in the Azure portal for monitoring Azure resources.
+    Azure Monitor tools that are used to collect and analyze data.
+    Data collected by Azure Monitor to monitor different Azure resources.
+
+
+
 ## Microsoft cloud security benchmark documentation
 [Microsoft cloud security benchmark documentation](https://learn.microsoft.com/en-us/security/benchmark/azure/)
 
