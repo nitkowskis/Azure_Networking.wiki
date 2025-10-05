@@ -14,6 +14,6 @@ The Virtual WAN architecture is a hub and spoke architecture with scale and perf
 
 Virtual WAN offers the following advantages:
 
-    Integrated connectivity solutions in hub and spoke: Automate site-to-site configuration and connectivity between on-premises sites and an Azure hub.
-    Automated spoke setup and configuration: Connect your virtual networks and workloads to the Azure hub seamlessly.
-    Intuitive troubleshooting: You can see the end-to-end flow within Azure, and then use this information to take required actions.
+*   Integrated connectivity solutions in hub and spoke: Automate site-to-site configuration and connectivity between on-premises sites and an Azure hub.
+*     Automated spoke setup and configuration: Connect your virtual networks and workloads to the Azure hub seamlessly.
+*     Intuitive troubleshooting: You can see the end-to-end flow within Azure, and then use this information to take required actions.
