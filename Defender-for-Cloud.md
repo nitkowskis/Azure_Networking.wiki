@@ -31,7 +31,7 @@ In this article, you learn about:
     Azure Monitor tools that are used to collect and analyze data.
     Data collected by Azure Monitor to monitor different Azure resources.
 
-
+---
 
 ## Microsoft cloud security benchmark documentation
 [Microsoft cloud security benchmark documentation](https://learn.microsoft.com/en-us/security/benchmark/azure/)
