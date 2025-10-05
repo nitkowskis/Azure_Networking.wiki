@@ -3,6 +3,8 @@
 ## Azure Network Security Blog
 [Azure Network Security Blog](https://techcommunity.microsoft.com/category/azure-network-security/blog/azurenetworksecurityblog)
 
+---
+
 ## Microsoft Defender for Cloud documentation
 [Microsoft Defender for Cloud documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
 
