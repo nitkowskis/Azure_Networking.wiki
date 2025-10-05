@@ -11,5 +11,5 @@
 
 ## MSFT Azure Monitor
 
-<img width="1386" height="1337" alt="menu-01" src="https://github.com/user-attachments/assets/0969a7cf-dc10-4ac0-a39b-80352eef894a" />
+<img width="775" height="775" alt="menu-01" src="https://github.com/user-attachments/assets/0969a7cf-dc10-4ac0-a39b-80352eef894a" />
 
