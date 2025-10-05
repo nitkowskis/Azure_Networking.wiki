@@ -8,3 +8,6 @@
 
 ## Azure Monitor documentation
 [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
+
+## Microsoft cloud security benchmark documentation
+[Microsoft cloud security benchmark documentation](https://learn.microsoft.com/en-us/security/benchmark/azure/)
