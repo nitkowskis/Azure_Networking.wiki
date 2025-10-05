@@ -1,4 +1,3 @@
-# Reference Images
 
 ## Azure Portal Defender for Cloud
 
