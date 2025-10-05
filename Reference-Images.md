@@ -3,15 +3,22 @@
 
 <img width="1226" height="997" alt="defender-for-cloud-search" src="https://github.com/user-attachments/assets/93127eb2-4bd6-4f00-a6d2-9acbb597bb90" />
 
+---
+
 ## MSFT Azure Cloud Security Benchmark
 
 <img width="667" height="337" alt="mcsb-vs-other-frameworks" src="https://github.com/user-attachments/assets/32b707e0-fe6e-43b8-b671-0015962ae60c" />
 
 <img width="1492" height="1042" alt="mcsb-defender-for-cloud" src="https://github.com/user-attachments/assets/6814c898-f5f6-4996-971d-7a8f03862d00" />
 
+---
+
 ## MSFT Azure Monitor
 
 <img width="775" height="775" alt="menu-01" src="https://github.com/user-attachments/assets/0969a7cf-dc10-4ac0-a39b-80352eef894a" />
 
+---
+
+## Azure Virtual WAN
 
 <img width="688" height="409" alt="virtual-wan-diagram" src="https://github.com/user-attachments/assets/0e5cbe92-2aa2-43b3-9e50-fb0449b1fafd" />
