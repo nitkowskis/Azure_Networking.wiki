@@ -17,6 +17,6 @@ The Microsoft cloud security benchmark (MCSB) includes a collection of high-impa
     Security controls: These recommendations are generally applicable across your cloud workloads. Each recommendation identifies a list of stakeholders that are typically involved in planning, approval, or implementation of the benchmark.
     Service baselines: These apply the controls to individual cloud services to provide recommendations on that specific service’s security configuration. We currently have service baselines available only for Azure.
 
-## Reference Images
+# Reference Images
 
 <img width="1226" height="997" alt="defender-for-cloud-search" src="https://github.com/user-attachments/assets/93127eb2-4bd6-4f00-a6d2-9acbb597bb90" />
