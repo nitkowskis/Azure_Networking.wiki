@@ -9,3 +9,6 @@ Microsoft Defender for Cloud is a [Cloud Native Application Protection Platform 
     [Cloud Workload Protection Platform (CWPP)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction#cloud-workload-protection-platform-cwpp) defends workloads such as virtual machines (VMs), containers, storage, databases, and serverless functions from threats.
 
 Defender for Cloud uses its broader Cloud Native Application Protection Platform (CNAPP) capabilities to unify protections into one experience. Defender for Cloud embeds security early in the development lifecycle. It helps DevOps teams find misconfigurations, apply policies, and fix risks early.
+
+<img width="1502" height="553" alt="defender-for-cloud-pillars" src="https://github.com/user-attachments/assets/149ed8b0-7d9d-4493-a65c-3e6b7d6cf736" />
+
