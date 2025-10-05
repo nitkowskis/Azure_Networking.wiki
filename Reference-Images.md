@@ -9,4 +9,7 @@
 
 <img width="1492" height="1042" alt="mcsb-defender-for-cloud" src="https://github.com/user-attachments/assets/6814c898-f5f6-4996-971d-7a8f03862d00" />
 
+## MSFT Azure Monitor
+
+<img width="2386" height="1337" alt="menu-01" src="https://github.com/user-attachments/assets/0969a7cf-dc10-4ac0-a39b-80352eef894a" />
 
