@@ -22,3 +22,8 @@
 ## Azure Virtual WAN
 
 <img width="688" height="409" alt="virtual-wan-diagram" src="https://github.com/user-attachments/assets/0e5cbe92-2aa2-43b3-9e50-fb0449b1fafd" />
+
+<img width="1365" height="817" alt="hub-spoke" src="https://github.com/user-attachments/assets/dbf3b5ea-7640-487e-9051-48c57fb008c9" />
+
+<img width="914" height="543" alt="contoso-pre-migration" src="https://github.com/user-attachments/assets/e314698d-2431-42c0-bfb4-17b6b93bcfa2" />
+
