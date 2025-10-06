@@ -44,3 +44,9 @@ Service baselines: These apply the controls to individual cloud services to prov
 
 We currently have service baselines available only for Azure.
 
+---
+
+<img width="775" height="500" alt="defender-for-cloud-pillars" src="https://github.com/user-attachments/assets/149ed8b0-7d9d-4493-a65c-3e6b7d6cf736" />
+
+<img width="775" height="500" alt="defender-plans" src="https://github.com/user-attachments/assets/ac532f79-07fe-4ac9-9f5d-0dbc7d15fa2e" />
+
