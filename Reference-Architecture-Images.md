@@ -35,6 +35,7 @@
 
 [What is a private endpoint?](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
 
+[Azure Private Link, Explained](https://www.megaport.com/blog/azure-private-link-explained/)
 
 <img width="555" height="245" alt="priate-link-service-qs-resources" src="https://github.com/user-attachments/assets/138bfe1e-3246-4d12-8b85-bbee2f84ccdd" />
 
