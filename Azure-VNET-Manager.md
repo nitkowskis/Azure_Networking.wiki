@@ -18,7 +18,7 @@ Azure Monitor Network Insights provides a comprehensive and visual representatio
 
 Azure Monitor Network Insights is structured around these key components of monitoring:
 
-    [Topology](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview#topology)
+[Topology](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview#topology)
     [Network health and metrics](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview#network-health-and-metrics)
     [Connectivity](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview#connectivity)
     [Traffic](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview#traffic)
