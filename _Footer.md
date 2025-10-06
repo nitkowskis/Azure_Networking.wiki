@@ -4,11 +4,3 @@
 * [Azure Networking Documentation](https://learn.microsoft.com/azure/virtual-network/)
 
 ---
-
-## Quick Links
-* [vNet Management](vnet-management)
-* [Well-Architected Security Assessments](security-assessments)
-* [Defender for Cloud](defender-for-cloud)
-* [Enterprise-Scale Landing Zones](landing-zones)
-* [Networking Topologies](networking-topologies)
-* [Reference Architectures](reference-architectures)
