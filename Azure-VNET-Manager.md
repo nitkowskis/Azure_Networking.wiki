@@ -12,6 +12,8 @@ With Virtual Network Manager, you can define network groups to identify and logi
 
 ## Network insights
 
+[Azure Network insights](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview)
+
 Azure Monitor Network Insights provides a comprehensive and visual representation through [topology](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-topology), [health](https://learn.microsoft.com/en-us/azure/service-health/resource-health-checks-resource-types) and [metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/metrics-index) for all deployed network resources, without requiring any configuration. It also provides access to network monitoring capabilities like [Connection monitor](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview), [NSG flow logs](https://learn.microsoft.com/en-us/azure/network-watcher/nsg-flow-logs-overview), [VNet flow logs](https://learn.microsoft.com/en-us/azure/network-watcher/vnet-flow-logs-overview), and [Traffic analytics](https://learn.microsoft.com/en-us/azure/network-watcher/traffic-analytics). Additionally, it provides access to Network Watcher [diagnostic tools](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-overview#network-diagnostic-tools).
 
 Azure Monitor Network Insights is structured around these key components of monitoring:
