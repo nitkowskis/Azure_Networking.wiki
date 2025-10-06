@@ -12,7 +12,7 @@ Azure Virtual WAN is a networking service that brings many networking, security,
 
 The Virtual WAN architecture is a hub and spoke architecture with scale and performance built in for branches (VPN/SD-WAN devices), users (Azure VPN/OpenVPN/IKEv2 clients), ExpressRoute circuits, and virtual networks. It enables a [global transit network architecture](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-global-transit-network-architecture), where the cloud hosted network 'hub' enables transitive connectivity between endpoints that might be distributed across different types of 'spokes'.
 
-<img width="2445" height="993" alt="virtual-wan-topology" src="https://github.com/user-attachments/assets/7be90411-b145-462d-802c-9705b2765cba" />
+<img width="1445" height="693" alt="virtual-wan-topology" src="https://github.com/user-attachments/assets/7be90411-b145-462d-802c-9705b2765cba" />
 
 
 Virtual WAN offers the following advantages:
