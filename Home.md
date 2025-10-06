@@ -10,8 +10,5 @@ Microsoft Defender for Cloud is a [Cloud Native Application Protection Platform 
 
 Defender for Cloud uses its broader Cloud Native Application Protection Platform (CNAPP) capabilities to unify protections into one experience. Defender for Cloud embeds security early in the development lifecycle. It helps DevOps teams find misconfigurations, apply policies, and fix risks early.
 
-<img width="775" height="500" alt="defender-for-cloud-pillars" src="https://github.com/user-attachments/assets/149ed8b0-7d9d-4493-a65c-3e6b7d6cf736" />
-
-<img width="775" height="500" alt="defender-plans" src="https://github.com/user-attachments/assets/ac532f79-07fe-4ac9-9f5d-0dbc7d15fa2e" />
 
 
