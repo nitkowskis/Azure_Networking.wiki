@@ -20,8 +20,6 @@ Provides diagrams and examples for secure hybrid connectivity (VPN/ExpressRoute)
 
 Together, these components form the foundation of a secure, scalable, and well-architected Azure network environment aligned with enterprise cloud governance standards.
 
-Would you like me to make this more technical (with service names, policies, and specific Azure references), or keep it at this executive-summary level?
-
 
 
 
