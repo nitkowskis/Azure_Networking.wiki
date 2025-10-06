@@ -12,5 +12,5 @@
 
 [Traditional Azure networking topology](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/define-an-azure-network-topology)
 
-<img width="2493" height="1017" alt="customer-managed-topology" src="https://github.com/user-attachments/assets/7bfd009c-d596-42a2-a3af-bbfded50e6f3" />
+<img width="1493" height="717" alt="customer-managed-topology" src="https://github.com/user-attachments/assets/7bfd009c-d596-42a2-a3af-bbfded50e6f3" />
 
