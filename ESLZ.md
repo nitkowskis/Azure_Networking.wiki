@@ -7,6 +7,7 @@ The Azure landing zone conceptual architecture below is an example of scaled-out
 ---
 ## Compliance Design Areas
 
+https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/media/alz-design-areas.svg
 
 
 ---
