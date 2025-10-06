@@ -33,7 +33,10 @@
 
 [Quickstart: Create a Private Link service by using the Azure portal](https://learn.microsoft.com/en-us/azure/private-link/create-private-link-service-portal?tabs=dynamic-ip)
 
-<img width="555" height="245" alt="private-link-service-qs-resources" src="https://github.com/user-attachments/assets/138bfe1e-3246-4d12-8b85-bbee2f84ccdd" />
+[What is a private endpoint?](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
+
+
+<img width="555" height="245" alt="priate-link-service-qs-resources" src="https://github.com/user-attachments/assets/138bfe1e-3246-4d12-8b85-bbee2f84ccdd" />
 
 <img width="496" height="270" alt="private-link-paas-workflow" src="https://github.com/user-attachments/assets/faa60a52-a1f6-46de-b7ac-baa661c5bdcc" />
 
