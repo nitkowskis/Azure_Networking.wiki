@@ -5,7 +5,20 @@
 * 	Allows for transit
 * 	Full transit mesh (any2any)
 * 	ER 2 ER - Global Reach routes over the MSFT backbone (by-passes hub)
-	
+
+---
+## Blueprints and Azure Poicy
+
+| Feature                | Azure Blueprints | Bicep + Deployment Stacks         |
+| ---------------------- | ---------------- | --------------------------------- |
+| Governance & RBAC      | Built-in         | Requires ARM/Policy integration   |
+| Compliance enforcement | Built-in         | Azure Policy assignments required |
+| Modularity             | Limited          | Very modular & reusable           |
+| Version control        | Supported        | Full Git-based control            |
+| CI/CD                  | Supported        | Full integration, more flexible   |
+| Future-proof           | Legacy           | Recommended by Microsoft          |
+
+---
 ## Iac	
 	
 	* Primary IaC Solutions for Azure
@@ -20,12 +33,24 @@
 	
 ## Azure Policy and Blueprints	Bicep Template
 
+| Feature                      | Description                                                |
+| ---------------------------- | ---------------------------------------------------------- |
+| **Resource Groups**          | Segregates networking, compute, monitoring                 |
+| **Virtual WAN + Hub**        | Hub-Spoke architecture for secure connectivity             |
+| **Key Vault**                | Secrets & certificates with soft delete + purge protection |
+| **Log Analytics Workspace**  | Central monitoring, security, audit logs                   |
+| **Azure Policy Assignments** | Enforce encryption and Key Vault best practices            |
+| **RBAC**                     | Compliance team = Reader; IT Security = Owner              |
+| **HIPAA Ready**              | Encryption, access control, monitoring, network isolation  |
+
+
+
 This Landing Zone template is modular, auditable, and can be integrated into Azure DevOps or GitHub Actions CI/CD pipelines. It’s ready for:
 	• Multiple hospitals / clinics
 	• HIPAA compliance
 	• Secure networking, monitoring, and RBAC
 
-I can extend this template next to include:
+Eextend this template next to include:
 	• Azure Firewall / NSGs
 	• VPN or ExpressRoute connections
 	• Azure Sentinel integration for SOC monitoring
