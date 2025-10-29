@@ -1,4 +1,4 @@
-Vwan	
+## Vwan	
 
 * Vpn 30 max tunnels
 * Vwan - 2k connections
@@ -6,7 +6,7 @@ Vwan
 * 	Full transit mesh (any2any)
 * 	ER 2 ER - Global Reach routes over the MSFT backbone (by-passes hub)
 	
-Iac	
+## Iac	
 	
 	* Primary IaC Solutions for Azure
 * 	IaC Solution	Language / Format	Best For	Notes
@@ -18,7 +18,7 @@ Iac
 * 	Chef/Puppet	Ruby DSL	Server configuration/state management	Legacy tools, less Azure-native now
 * 	Azure Blueprints / Policy	Declarative governance	Compliance, RBAC, policy enforcement	Often used with IaC for guardrails
 	
-Azure Policy and Blueprints	Bicep Template
+## Azure Policy and Blueprints	Bicep Template
 
 This Landing Zone template is modular, auditable, and can be integrated into Azure DevOps or GitHub Actions CI/CD pipelines. It’s ready for:
 	• Multiple hospitals / clinics
