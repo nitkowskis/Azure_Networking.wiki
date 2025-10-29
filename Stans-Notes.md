@@ -31,31 +31,3 @@
 * 	Chef/Puppet	Ruby DSL	Server configuration/state management	Legacy tools, less Azure-native now
 * 	Azure Blueprints / Policy	Declarative governance	Compliance, RBAC, policy enforcement	Often used with IaC for guardrails
 	
-## Azure Policy and Blueprints	Bicep Template
-
-| Feature                      | Description                                                |
-| ---------------------------- | ---------------------------------------------------------- |
-| **Resource Groups**          | Segregates networking, compute, monitoring                 |
-| **Virtual WAN + Hub**        | Hub-Spoke architecture for secure connectivity             |
-| **Key Vault**                | Secrets & certificates with soft delete + purge protection |
-| **Log Analytics Workspace**  | Central monitoring, security, audit logs                   |
-| **Azure Policy Assignments** | Enforce encryption and Key Vault best practices            |
-| **RBAC**                     | Compliance team = Reader; IT Security = Owner              |
-| **HIPAA Ready**              | Encryption, access control, monitoring, network isolation  |
-
-
-
-This Landing Zone template is modular, auditable, and can be integrated into Azure DevOps or GitHub Actions CI/CD pipelines. It’s ready for:
-	• Multiple hospitals / clinics
-	• HIPAA compliance
-	• Secure networking, monitoring, and RBAC
-
-Eextend this template next to include:
-	• Azure Firewall / NSGs
-	• VPN or ExpressRoute connections
-	• Azure Sentinel integration for SOC monitoring
-	• Managed SQL + Storage with TDE
-
-
-Azure SQL enables TDE by default, encrypting the database at rest without application changes. You can also manage your own keys using Azure Key Vault (BYOK – Bring Your Own Key).
-
