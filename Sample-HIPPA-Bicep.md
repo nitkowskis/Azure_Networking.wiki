@@ -36,6 +36,18 @@ Azure SQL enables TDE by default, encrypting the database at rest without applic
 * Network	Private endpoints / VNet integration	Minimize public exposure
 * Access Control	RBAC + Managed Identity	Limit access to sensitive data
 
+---
+## Deployment Order in Bicep Landing Zone
+
+## Resource Groups: Networking, Compute, Monitoring
+## Key Vault: Store CMKs for SQL and Storage
+## Virtual WAN / Hub: Secure network backbone
+## Storage Account: Encrypted, private endpoint optional
+## SQL Server & Database: TDE enabled
+## RBAC & Policy Assignments: Enforce compliance
+
+---
+
 ## Code Sample## 
 
 @description('Azure region for resources')
