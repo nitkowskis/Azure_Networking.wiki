@@ -1,3 +1,19 @@
+## This Landing Zone template is modular, auditable, and can be integrated into Azure DevOps or GitHub Actions CI/CD pipelines. It’s ready for:
+	• Multiple hospitals / clinics
+	• HIPAA compliance
+	• Secure networking, monitoring, and RBAC
+
+Extend this template next to include:
+	• Azure Firewall / NSGs
+	• VPN or ExpressRoute connections
+	• Azure Sentinel integration for SOC monitoring
+	• Managed SQL + Storage with TDE
+
+
+Azure SQL enables TDE by default, encrypting the database at rest without application changes. You can also manage your own keys using Azure Key Vault (BYOK – Bring Your Own Key).
+
+
+
 ## Bicep for HIPPA
 
 | Feature                      | Description                                                |
