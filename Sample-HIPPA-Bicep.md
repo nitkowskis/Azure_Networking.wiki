@@ -12,8 +12,6 @@ Extend this template next to include:
 
 Azure SQL enables TDE by default, encrypting the database at rest without application changes. You can also manage your own keys using Azure Key Vault (BYOK – Bring Your Own Key).
 
-
-
 ## Bicep for HIPPA
 
 | Feature                      | Description                                                |
@@ -29,6 +27,7 @@ Azure SQL enables TDE by default, encrypting the database at rest without applic
 ---
 
 ## Key Points for HIPAA Compliance
+
 * Resource	Encryption	Notes
 * Azure SQL DB	TDE (Service-managed by default, CMK optional)	Encrypts database files and backups
 * Azure Storage	Encryption at rest (service-managed or CMK)	Use CMK for full key control
@@ -37,14 +36,15 @@ Azure SQL enables TDE by default, encrypting the database at rest without applic
 * Access Control	RBAC + Managed Identity	Limit access to sensitive data
 
 ---
+
 ## Deployment Order in Bicep Landing Zone
 
-## Resource Groups: Networking, Compute, Monitoring
-## Key Vault: Store CMKs for SQL and Storage
-## Virtual WAN / Hub: Secure network backbone
-## Storage Account: Encrypted, private endpoint optional
-## SQL Server & Database: TDE enabled
-## RBAC & Policy Assignments: Enforce compliance
+* Resource Groups: Networking, Compute, Monitoring
+* Key Vault: Store CMKs for SQL and Storage
+* Virtual WAN / Hub: Secure network backbone
+* Storage Account: Encrypted, private endpoint optional
+* SQL Server & Database: TDE enabled
+* RBAC & Policy Assignments: Enforce compliance
 
 ---
 
