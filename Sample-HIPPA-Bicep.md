@@ -26,10 +26,17 @@ Azure SQL enables TDE by default, encrypting the database at rest without applic
 | **RBAC**                     | Compliance team = Reader; IT Security = Owner              |
 | **HIPAA Ready**              | Encryption, access control, monitoring, network isolation  |
 
-
 ---
 
-Code Sample## 
+## Key Points for HIPAA Compliance
+* Resource	Encryption	Notes
+* Azure SQL DB	TDE (Service-managed by default, CMK optional)	Encrypts database files and backups
+* Azure Storage	Encryption at rest (service-managed or CMK)	Use CMK for full key control
+* Key Vault	Soft delete + purge protection	Can store keys for SQL & Storage
+* Network	Private endpoints / VNet integration	Minimize public exposure
+* Access Control	RBAC + Managed Identity	Limit access to sensitive data
+
+## Code Sample## 
 
 @description('Azure region for resources')
 param location string = 'EastUS'
