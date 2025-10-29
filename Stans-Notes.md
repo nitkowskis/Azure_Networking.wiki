@@ -1,77 +1,36 @@
+Vwan	
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
-xmlns="http://www.w3.org/TR/REC-html40">
+* Vpn 30 max tunnels
+* Vwan - 2k connections
+* 	Allows for transit
+* 	Full transit mesh (any2any)
+* 	ER 2 ER - Global Reach routes over the MSFT backbone (by-passes hub)
+	
+Iac	
+	
+	* Primary IaC Solutions for Azure
+* 	IaC Solution	Language / Format	Best For	Notes
+* 	Azure Bicep	Domain-specific language (DSL) for ARM	Native Azure deployments	Simplifies ARM templates with modern syntax
+* 	ARM Templates (JSON)	JSON	Legacy or automation pipelines	Foundation for Bicep, still supported
+* 	Terraform	HCL (HashiCorp Configuration Language)	Multi-cloud & Azure	Most popular for hybrid/multi-cloud IaC
+* 	Pulumi	Real programming languages (Python, C#, TS, Go)	Dev-oriented environments	Uses code instead of DSL; integrates CI/CD easily
+* 	Ansible	YAML playbooks	Configuration management + provisioning	Commonly used post-deployment (install, patch, configure)
+* 	Chef/Puppet	Ruby DSL	Server configuration/state management	Legacy tools, less Azure-native now
+* 	Azure Blueprints / Policy	Declarative governance	Compliance, RBAC, policy enforcement	Often used with IaC for guardrails
+	
+Azure Policy and Blueprints	Bicep Template
 
-<head>
+This Landing Zone template is modular, auditable, and can be integrated into Azure DevOps or GitHub Actions CI/CD pipelines. It’s ready for:
+	• Multiple hospitals / clinics
+	• HIPAA compliance
+	• Secure networking, monitoring, and RBAC
 
-<meta name=ProgId content=OneNote.File>
-<meta name=Generator content="Microsoft OneNote 15">
-</head>
-
-<body lang=en-US style='font-family:Calibri;font-size:11.0pt'>
-<!--StartFragment-->
-
-<div style='direction:ltr'>
-
-
-Vwan |  
--- | --
+I can extend this template next to include:
+	• Azure Firewall / NSGs
+	• VPN or ExpressRoute connections
+	• Azure Sentinel integration for SOC monitoring
+	• Managed SQL + Storage with TDE
 
 
+Azure SQL enables TDE by default, encrypting the database at rest without application changes. You can also manage your own keys using Azure Key Vault (BYOK – Bring Your Own Key).
 
-
-</div>
-
-<p style='margin:0in;font-family:"Calisto MT";font-size:12.0pt;color:black'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>This <span
-style='font-weight:bold'>Landing Zone template</span> is modular, auditable,
-and can be integrated into <span style='font-weight:bold'>Azure DevOps or
-GitHub Actions</span> CI/CD pipelines. It’s ready for:</p>
-
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:11.0pt'>Multiple hospitals / clinics</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:11.0pt'>HIPAA compliance</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-family:Calibri;font-size:11.0pt'>Secure networking,
-     monitoring, and RBAC</span></li>
-</ul>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>If you want, I can <span
-style='font-weight:bold'>extend this template next</span> to include:</p>
-
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Azure
-     Firewall / NSGs</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>VPN or
-     ExpressRoute connections</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Azure
-     Sentinel integration for SOC monitoring</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Managed SQL
-     + Storage with TDE</span></li>
-</ul>
-
-<p style='margin:0in;font-family:"Calisto MT";font-size:12.0pt;color:black'>&nbsp;</p>
-
-<p style='margin:0in;font-family:"Calisto MT";font-size:12.0pt;color:#979797'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>Azure SQL enables <span
-style='font-weight:bold'>TDE by default</span>, encrypting the database at rest
-without application changes. You can also manage your own keys using <span
-style='font-weight:bold'>Azure Key Vault</span> (BYOK – Bring Your Own Key).</p>
-
-<!--EndFragment-->
-</body>
-
-</html>
