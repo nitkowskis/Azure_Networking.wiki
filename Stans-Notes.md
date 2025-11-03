@@ -7,7 +7,7 @@
 * 	ER 2 ER - Global Reach routes over the MSFT backbone (by-passes hub)
 
 ---
-## Blueprints and Azure Poicy
+## Blueprints and Azure Policy
 
 | Feature                | Azure Blueprints | Bicep + Deployment Stacks         |
 | ---------------------- | ---------------- | --------------------------------- |
