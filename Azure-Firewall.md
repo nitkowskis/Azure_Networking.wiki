@@ -30,13 +30,10 @@ Under Settings, select Rules and then Network Rule Collection.
 
 Add a new rule to allow inbound traffic to port 22 (SFTP):
 
-Name: SFTP-Allow
-
-Action: Allow
-
-Rule Type: Deny (if you want to deny everything else except port 22) or Allow
-
-Protocol: TCP
+* Name: SFTP-Allow
+* Action: Allow
+* Rule Type: Deny (if you want to deny everything else except port 22) or Allow
+* Protocol: TCP
 
 Destination IP Addresses: Specify the IP address or range of your SFTP-enabled Azure Storage account (you might use the Public IP or Private Endpoint depending on how your environment is set up).
 
@@ -81,20 +78,16 @@ You can also use Azure Network Watcher to troubleshoot and verify that traffic f
 ## Summary of Steps:
 
 * Enable SFTP on your Azure Storage Account.
-
 * Deploy and configure Azure Firewall in the correct VNet.
-
 * Create Network Rules on Azure Firewall to allow inbound SFTP traffic on TCP port 22.
-
 * Define IP ranges or Private Endpoint access to further control traffic.
-
 * Monitor access through Firewall logs.
 
 * By setting up Azure Firewall in this way, you ensure that only authorized traffic can access your SFTP-enabled Storage Account, providing an additional layer of security around your SFTP traffic.
 
 ---
 
-# 🛠 Step-by-Step Configuration
+# 🛠 Azure Front Door Step-by-Step Configuration
 ## 1. Create SFTP-enabled Storage Account
 
 Go to Storage Accounts → Create
