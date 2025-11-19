@@ -159,7 +159,11 @@ sftp -i mykey.pem user@<Azure Firewall Public IP>
 You should now connect successfully while the Storage Account remains private.
 
 🎯 Summary: What Works & What Doesn’t
+
 Requirement	Supported?	Path
+
 Secure SFTP access	✔ Yes	Client → FW → Private Endpoint → Storage
+
 Use Azure Front Door for SFTP	❌ No	Front Door only supports HTTP/HTTPS
+
 Use Front Door for HTTPS endpoints	✔ Yes	AFD → Private Link → Storage
