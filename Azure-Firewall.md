@@ -1,0 +1,93 @@
+# To configure an Azure Firewall for an SFTP-enabled Storage Account, the primary goal is to secure and manage access to your Azure Blob Storage or File Storage that supports SFTP (via Azure Storage SFTP). Azure Firewall will allow you to define and enforce rules on the traffic flowing into and out of your SFTP-enabled storage, ensuring that only authorized traffic can access the service.
+
+Here's how you can configure an Azure Firewall to protect and allow access to your SFTP-enabled Azure Storage Account:
+
+## 1. Understand the SFTP Protocol on Azure Storage
+
+First, it’s important to know that SFTP for Azure Blob Storage is typically accessed over TCP port 22, which is the default port for SSH-based connections.
+
+When you enable SFTP support on a Storage Account, Azure provides an endpoint that listens on port 22. To secure this access, you can use Azure Firewall to restrict traffic based on IP addresses, protocols, or other criteria.
+
+## 2. Deploy Azure Firewall
+
+If you don't already have an Azure Firewall deployed, you'll need to set it up. Azure Firewall acts as a stateful firewall that inspects traffic at the network level and can filter traffic based on IP, protocol, and ports.
+
+You can deploy an Azure Firewall in the Virtual Network (VNet) that contains the SFTP-enabled Storage Account or in a hub-and-spoke network topology.
+
+Go to Azure Portal > Create a Resource > Networking > Azure Firewall.
+
+Set up the firewall in the appropriate VNet (usually the one where you want to control traffic to the SFTP endpoint).
+
+## 3. Configure Network Rules for SFTP Traffic
+
+Once your Azure Firewall is deployed, you’ll need to configure it to allow SFTP traffic to your SFTP-enabled Storage Account. This will typically involve creating Network Rules to permit access to port 22.
+
+## Steps to create a Network Rule Collection for SFTP:
+
+Go to Azure Firewall in the Azure Portal.
+
+Under Settings, select Rules and then Network Rule Collection.
+
+Add a new rule to allow inbound traffic to port 22 (SFTP):
+
+Name: SFTP-Allow
+
+Action: Allow
+
+Rule Type: Deny (if you want to deny everything else except port 22) or Allow
+
+Protocol: TCP
+
+Destination IP Addresses: Specify the IP address or range of your SFTP-enabled Azure Storage account (you might use the Public IP or Private Endpoint depending on how your environment is set up).
+
+Destination Ports: 22 (this is the default port for SFTP).
+
+Source IP: You can specify the IP ranges that are allowed to connect to the SFTP endpoint. For example, only allow access from a specific set of trusted external IPs or networks.
+
+Example rule for SFTP access:
+Name	Action	Protocol	Source IP	Destination IP	Destination Port	Description
+Allow-SFTP	Allow	TCP	203.0.113.0/24	52.174.x.x (Storage)	22	Allow SFTP from trusted IPs
+
+Important: If you're using Private Endpoints (recommended for internal access), you would restrict the traffic to the private IP address of your Storage Account.
+
+## 4. Configure Application Rules (Optional)
+
+If you're using Azure Firewall Premium, you can also configure Application Rules for further filtering. While Application Rules are typically used for HTTP(S) traffic, they can be useful if you have any other application-level inspection to do.
+
+## 5. Ensure Proper Route Configuration
+
+When you configure Azure Firewall, make sure that the default route is set to route traffic through the Firewall for inspection. If you’re using a Private Endpoint for the Storage Account, ensure that the firewall allows the connection to the private IP address of your storage.
+
+In your Virtual Network (VNet), ensure that the route table points to the firewall for traffic that should be inspected.
+
+## 6. Optional: Use Diagnostic Logs for Monitoring
+
+Azure Firewall can log traffic, which is helpful for monitoring and auditing access to your SFTP endpoint.
+
+Enable Diagnostic Logs for the firewall, which will allow you to track the allowed and denied traffic.
+
+Logs can be sent to Log Analytics for deeper insights into who is accessing the SFTP-enabled storage account and how often.
+
+## 7. Testing and Monitoring
+
+Once your firewall rules are configured:
+
+Test the SFTP access from an allowed source to ensure the traffic is being routed and allowed properly.
+
+Monitor the firewall logs to ensure that there is no unwanted traffic reaching your SFTP endpoint.
+
+You can also use Azure Network Watcher to troubleshoot and verify that traffic flows as expected.
+
+## Summary of Steps:
+
+Enable SFTP on your Azure Storage Account.
+
+Deploy and configure Azure Firewall in the correct VNet.
+
+Create Network Rules on Azure Firewall to allow inbound SFTP traffic on TCP port 22.
+
+Define IP ranges or Private Endpoint access to further control traffic.
+
+Monitor access through Firewall logs.
+
+By setting up Azure Firewall in this way, you ensure that only authorized traffic can access your SFTP-enabled Storage Account, providing an additional layer of security around your SFTP traffic.
