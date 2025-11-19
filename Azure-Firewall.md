@@ -91,12 +91,9 @@ Once your firewall rules are configured:
 Go to Storage Accounts → Create
 
 Select Enable SFTP
-
-Under Networking:
-
-Disable public network access
-
-Enable Private Endpoint (Blob endpoint)
+* Under Networking:
+* Disable public network access
+* Enable Private Endpoint (Blob endpoint)
 
 ## 2. Create Private Endpoint
 
@@ -109,11 +106,9 @@ privatelink.blob.core.windows.net
 
 ## 3. Deploy Azure Firewall
 
-Create Azure Firewall Premium
-
-Assign a Public IP
-
-Place in same VNet as private endpoint (usually in a DMZ subnet)
+* Create Azure Firewall Premium
+* Assign a Public IP
+* Place in same VNet as private endpoint (usually in a DMZ subnet)
 
 ## 4. Configure Firewall DNAT rules (for SFTP)
 
@@ -142,19 +137,13 @@ This part does not apply to SFTP, only for web/API access.
 
 # Steps:
 
-Create Azure Front Door Standard/Premium
-
-Add an Origin Group
-
-Add an Origin via Private Link:
-
-Origin Type: Storage Account static website or Blob (for REST API access)
-
-Enable Private Link
-
-Associate an AFD WAF policy
-
-Set Routing rules
+* Create Azure Front Door Standard/Premium
+* Add an Origin Group
+* Add an Origin via Private Link:
+* Origin Type: Storage Account static website or Blob (for REST API access)
+* Enable Private Link
+* Associate an AFD WAF policy
+* Set Routing rules
 
 This path ensures:
 
@@ -163,11 +152,9 @@ AFD → Private Link → Storage Account
 
 ## 7. Harden Storage Account Network Rules
 
-Ensure Public network access = Disabled
-
-Allow Trusted Microsoft Services if needed
-
-Confirm only private endpoint is permitted
+* Ensure Public network access = Disabled
+* Allow Trusted Microsoft Services if needed
+* Confirm only private endpoint is permitted
 
 ## 8. Test SFTP
 
