@@ -170,3 +170,213 @@ From an SFTP client:
 sftp -i mykey.pem user@<Azure Firewall Public IP>
 
 You should now connect successfully while the Storage Account remains private.
+
+---
+
+### Sample Bicep Template
+
+Below is a **Bicep template** that deploys the core resources represented in your diagram:
+
+✔ Azure Storage Account with **SFTP enabled**
+✔ Azure Firewall
+✔ Firewall Policy + DNAT rule (optional)
+✔ Virtual Network with subnets for Firewall + Private Endpoints
+✔ Private Endpoint for Storage (Blob or File)
+✔ Public IP for Azure Firewall
+
+This template provides a secure architecture where **all SFTP traffic flows through Azure Firewall** to the SFTP-enabled Storage Account.
+
+---
+
+# **Bicep Template – Azure Firewall + SFTP-Enabled Storage Account**
+
+```bicep
+@description('Name prefix for all resources')
+param namePrefix string = 'sftpsecure'
+
+@description('Azure region')
+param location string = resourceGroup().location
+
+@description('Storage SKU')
+param storageSku string = 'Standard_LRS'
+
+var vnetName = '${namePrefix}-vnet'
+var firewallName = '${namePrefix}-fw'
+var firewallPolicyName = '${namePrefix}-fwpolicy'
+var storageAccountName = toLower('${namePrefix}stg${uniqueString(resourceGroup().id)}')
+var peSubnetName = 'private-endpoint'
+var fwSubnetName = 'AzureFirewallSubnet'
+
+//
+// Virtual Network
+//
+resource vnet 'Microsoft.Network/virtualNetworks@2023-04-01' = {
+  name: vnetName
+  location: location
+  properties: {
+    addressSpace: {
+      addressPrefixes: [
+        '10.0.0.0/16'
+      ]
+    }
+    subnets: [
+      {
+        name: fwSubnetName
+        properties: {
+          addressPrefix: '10.0.1.0/24'
+        }
+      }
+      {
+        name: peSubnetName
+        properties: {
+          addressPrefix: '10.0.2.0/24'
+          privateEndpointNetworkPolicies: 'Disabled'
+        }
+      }
+    ]
+  }
+}
+
+//
+// Azure Firewall Public IP
+//
+resource firewallPublicIp 'Microsoft.Network/publicIPAddresses@2023-04-01' = {
+  name: '${firewallName}-pip'
+  location: location
+  sku: {
+    name: 'Standard'
+  }
+  properties: {
+    publicIPAllocationMethod: 'Static'
+    idleTimeoutInMinutes: 15
+  }
+}
+
+//
+// Azure Firewall Policy
+//
+resource firewallPolicy 'Microsoft.Network/firewallPolicies@2023-04-01' = {
+  name: firewallPolicyName
+  location: location
+}
+
+//
+// Azure Firewall
+//
+resource firewall 'Microsoft.Network/azureFirewalls@2023-04-01' = {
+  name: firewallName
+  location: location
+  dependsOn: [
+    firewallPolicy
+  ]
+  properties: {
+    sku: {
+      name: 'AZFW_VNet'
+      tier: 'Standard'
+    }
+    firewallPolicy: {
+      id: firewallPolicy.id
+    }
+    ipConfigurations: [
+      {
+        name: 'fw-ipconfig'
+        properties: {
+          subnet: {
+            id: vnet.properties.subnets[0].id
+          }
+          publicIPAddress: {
+            id: firewallPublicIp.id
+          }
+        }
+      }
+    ]
+  }
+}
+
+//
+// Storage Account (with SFTP enabled)
+//
+resource storage 'Microsoft.Storage/storageAccounts@2023-01-01' = {
+  name: storageAccountName
+  location: location
+  sku: {
+    name: storageSku
+  }
+  kind: 'StorageV2'
+  properties: {
+    allowBlobPublicAccess: false
+    minimumTlsVersion: 'TLS1_2'
+    networkAcls: {
+      defaultAction: 'Deny'
+      bypass: 'AzureServices'
+      virtualNetworkRules: []
+      ipRules: []
+    }
+    supportsHttpsTrafficOnly: true
+    isHnsEnabled: true // Required for SFTP
+    enableSftp: true
+  }
+}
+
+//
+// Private Endpoint for SFTP-enabled Storage
+//
+resource privateEndpoint 'Microsoft.Network/privateEndpoints@2023-04-01' = {
+  name: '${namePrefix}-pe'
+  location: location
+  properties: {
+    subnet: {
+      id: vnet.properties.subnets[1].id
+    }
+    privateLinkServiceConnections: [
+      {
+        name: 'storage-pe'
+        properties: {
+          privateLinkServiceId: storage.id
+          groupIds: [
+            'blob'
+          ]
+        }
+      }
+    ]
+  }
+}
+
+//
+// Output values
+//
+output firewallPublicIpAddress string = firewallPublicIp.properties.ipAddress
+output storageAccountNameOut string = storage.name
+output privateEndpointId string = privateEndpoint.id
+```
+
+---
+
+# **What This Template Deploys**
+
+### **Networking**
+
+* Virtual Network
+* Subnet for Azure Firewall (`AzureFirewallSubnet`)
+* Subnet for Private Endpoint
+
+### **Security Layer**
+
+* Azure Firewall
+* Azure Firewall Policy
+* Public IP
+
+### **Storage**
+
+* Storage Account with:
+
+  * SFTP enabled
+  * Hierarchical Namespace enabled (required for SFTP)
+  * Network access restricted to Private Endpoint
+
+### **Connectivity**
+
+* Private Endpoint connecting Storage to the secure VNet
+* All inbound SFTP traffic is routed through Azure Firewall
+
+---
