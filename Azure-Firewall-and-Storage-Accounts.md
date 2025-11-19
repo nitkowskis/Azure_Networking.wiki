@@ -5,7 +5,7 @@
 
 🎯 Summary: What Works & What Doesn’t
 
-## Requirement	Supported?	Path
+### Requirement	Supported?	Path
 * Secure SFTP access	✔ Yes	Client → FW → Private Endpoint → Storage
 * Use Azure Front Door for SFTP	❌ No	Front Door only supports HTTP/HTTPS
 * Use Front Door for HTTPS endpoints	✔ Yes	AFD → Private Link → Storage
