@@ -80,14 +80,14 @@ You can also use Azure Network Watcher to troubleshoot and verify that traffic f
 
 ## Summary of Steps:
 
-Enable SFTP on your Azure Storage Account.
+* Enable SFTP on your Azure Storage Account.
 
-Deploy and configure Azure Firewall in the correct VNet.
+* Deploy and configure Azure Firewall in the correct VNet.
 
-Create Network Rules on Azure Firewall to allow inbound SFTP traffic on TCP port 22.
+* Create Network Rules on Azure Firewall to allow inbound SFTP traffic on TCP port 22.
 
-Define IP ranges or Private Endpoint access to further control traffic.
+* Define IP ranges or Private Endpoint access to further control traffic.
 
-Monitor access through Firewall logs.
+* Monitor access through Firewall logs.
 
-By setting up Azure Firewall in this way, you ensure that only authorized traffic can access your SFTP-enabled Storage Account, providing an additional layer of security around your SFTP traffic.
+* By setting up Azure Firewall in this way, you ensure that only authorized traffic can access your SFTP-enabled Storage Account, providing an additional layer of security around your SFTP traffic.
