@@ -13,10 +13,8 @@ When you enable SFTP support on a Storage Account, Azure provides an endpoint th
 If you don't already have an Azure Firewall deployed, you'll need to set it up. Azure Firewall acts as a stateful firewall that inspects traffic at the network level and can filter traffic based on IP, protocol, and ports.
 
 You can deploy an Azure Firewall in the Virtual Network (VNet) that contains the SFTP-enabled Storage Account or in a hub-and-spoke network topology.
-
-Go to Azure Portal > Create a Resource > Networking > Azure Firewall.
-
-Set up the firewall in the appropriate VNet (usually the one where you want to control traffic to the SFTP endpoint).
+* Go to Azure Portal > Create a Resource > Networking > Azure Firewall.
+* Set up the firewall in the appropriate VNet (usually the one where you want to control traffic to the SFTP endpoint).
 
 ## 3. Configure Network Rules for SFTP Traffic
 
@@ -53,9 +51,8 @@ If you're using Azure Firewall Premium, you can also configure Application Rules
 
 ## 5. Ensure Proper Route Configuration
 
-When you configure Azure Firewall, make sure that the default route is set to route traffic through the Firewall for inspection. If you’re using a Private Endpoint for the Storage Account, ensure that the firewall allows the connection to the private IP address of your storage.
-
-In your Virtual Network (VNet), ensure that the route table points to the firewall for traffic that should be inspected.
+* When you configure Azure Firewall, make sure that the default route is set to route traffic through the Firewall for inspection. If you’re using a Private Endpoint for the Storage Account, ensure that the firewall allows the connection to the private IP address of your storage.
+* In your Virtual Network (VNet), ensure that the route table points to the firewall for traffic that should be inspected.
 
 ## 6. Optional: Use Diagnostic Logs for Monitoring
 
@@ -97,12 +94,10 @@ Select Enable SFTP
 
 ## 2. Create Private Endpoint
 
-Resource: Storage Account → Blob
-
-Virtual Network: VNet where Azure Firewall is deployed
-
-Integrate with Private DNS Zone:
-privatelink.blob.core.windows.net
+* Resource: Storage Account → Blob
+* Virtual Network: VNet where Azure Firewall is deployed
+* Integrate with Private DNS Zone:
+* privatelink.blob.core.windows.net
 
 ## 3. Deploy Azure Firewall
 
@@ -159,7 +154,6 @@ AFD → Private Link → Storage Account
 ## 8. Test SFTP
 
 From an SFTP client:
-
 sftp -i mykey.pem user@<Azure Firewall Public IP>
 
 You should now connect successfully while the Storage Account remains private.
