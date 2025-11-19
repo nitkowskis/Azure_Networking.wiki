@@ -82,7 +82,7 @@ Once your firewall rules are configured:
 
 ---
 
-# 🛠 Azure Front Door Step-by-Step Configuration
+# Azure Front Door Step-by-Step Configuration
 ## 1. Create SFTP-enabled Storage Account
 
 Go to Storage Accounts → Create
