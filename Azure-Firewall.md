@@ -91,3 +91,103 @@ You can also use Azure Network Watcher to troubleshoot and verify that traffic f
 * Monitor access through Firewall logs.
 
 * By setting up Azure Firewall in this way, you ensure that only authorized traffic can access your SFTP-enabled Storage Account, providing an additional layer of security around your SFTP traffic.
+
+---
+
+# 🛠 Step-by-Step Configuration
+## 1. Create SFTP-enabled Storage Account
+
+Go to Storage Accounts → Create
+
+Select Enable SFTP
+
+Under Networking:
+
+Disable public network access
+
+Enable Private Endpoint (Blob endpoint)
+
+## 2. Create Private Endpoint
+
+Resource: Storage Account → Blob
+
+Virtual Network: VNet where Azure Firewall is deployed
+
+Integrate with Private DNS Zone:
+privatelink.blob.core.windows.net
+
+## 3. Deploy Azure Firewall
+
+Create Azure Firewall Premium
+
+Assign a Public IP
+
+Place in same VNet as private endpoint (usually in a DMZ subnet)
+
+## 4. Configure Firewall DNAT rules (for SFTP)
+
+Azure Firewall must translate inbound port 22 to the Storage Private Endpoint.
+
+## Example rule:
+
+Setting	Value
+Name	Allow-SFTP-Inbound
+Source IP	* or restricted client ranges
+Destination	Firewall Public IP
+Protocol	TCP
+Port	22
+Translated Address	Private Endpoint IP
+Translated Port	22
+Action	Allow
+## 5. Configure Application & Network Rules (optional)
+
+Allow Storage Account private endpoint traffic
+
+Restrict outbound traffic if needed
+
+## 6. (Optional) Integrate Azure Front Door for HTTPS access
+
+This part does not apply to SFTP, only for web/API access.
+
+# Steps:
+
+Create Azure Front Door Standard/Premium
+
+Add an Origin Group
+
+Add an Origin via Private Link:
+
+Origin Type: Storage Account static website or Blob (for REST API access)
+
+Enable Private Link
+
+Associate an AFD WAF policy
+
+Set Routing rules
+
+This path ensures:
+
+AFD → Private Link → Storage Account
+(no public exposure)
+
+## 7. Harden Storage Account Network Rules
+
+Ensure Public network access = Disabled
+
+Allow Trusted Microsoft Services if needed
+
+Confirm only private endpoint is permitted
+
+## 8. Test SFTP
+
+From an SFTP client:
+
+sftp -i mykey.pem user@<Azure Firewall Public IP>
+
+You should now connect successfully while the Storage Account remains private.
+
+🎯 Summary: What Works & What Doesn’t
+Requirement	Supported?	Path
+Secure SFTP access	✔ Yes	Client → FW → Private Endpoint → Storage
+Use Azure Front Door for SFTP	❌ No	Front Door only supports HTTP/HTTPS
+Use Front Door for HTTPS endpoints	✔ Yes	AFD → Private Link → Storage
