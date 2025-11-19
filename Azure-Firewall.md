@@ -59,21 +59,19 @@ In your Virtual Network (VNet), ensure that the route table points to the firewa
 
 ## 6. Optional: Use Diagnostic Logs for Monitoring
 
-Azure Firewall can log traffic, which is helpful for monitoring and auditing access to your SFTP endpoint.
-
-Enable Diagnostic Logs for the firewall, which will allow you to track the allowed and denied traffic.
-
-Logs can be sent to Log Analytics for deeper insights into who is accessing the SFTP-enabled storage account and how often.
+* Azure Firewall can log traffic, which is helpful for monitoring and auditing access to your SFTP endpoint.
+* Enable Diagnostic Logs for the firewall, which will allow you to track the allowed and denied traffic.
+* Logs can be sent to Log Analytics for deeper insights into who is accessing the SFTP-enabled storage account and how often.
 
 ## 7. Testing and Monitoring
-
 Once your firewall rules are configured:
-
-Test the SFTP access from an allowed source to ensure the traffic is being routed and allowed properly.
-
-Monitor the firewall logs to ensure that there is no unwanted traffic reaching your SFTP endpoint.
-
-You can also use Azure Network Watcher to troubleshoot and verify that traffic flows as expected.
+* Test the SFTP access from an allowed source to ensure the traffic is being routed and allowed properly.
+* Monitor the firewall logs to ensure that there is no unwanted traffic reaching your SFTP endpoint.
+* You can also use Azure Network Watcher to troubleshoot and verify that traffic flows as expected.
+* Once your firewall rules are configured:
+* Test the SFTP access from an allowed source to ensure the traffic is being routed and allowed properly.
+* Monitor the firewall logs to ensure that there is no unwanted traffic reaching your SFTP endpoint.
+* You can also use Azure Network Watcher to troubleshoot and verify that traffic flows as expected.
 
 ## Summary of Steps:
 
