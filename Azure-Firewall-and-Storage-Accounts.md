@@ -1,7 +1,8 @@
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/06b48c19-b1a8-46ce-959e-b2521c9c8c1e" />
 
-### To configure an Azure Firewall for an SFTP-enabled Storage Account, the primary goal is to secure and manage access to your Azure Blob Storage or File Storage that supports SFTP (via Azure Storage SFTP). Azure Firewall will allow you to define and enforce rules on the traffic flowing into and out of your SFTP-enabled storage, ensuring that only authorized traffic can access the service.
+### To configure an Azure Firewall for an SFTP-enabled Storage Account: 
+The primary goal is to secure and manage access to your Azure Blob Storage or File Storage that supports SFTP (via Azure Storage SFTP). Azure Firewall will allow you to define and enforce rules on the traffic flowing into and out of your SFTP-enabled storage, ensuring that only authorized traffic can access the service.
 
 🎯 Summary: What Works & What Doesn’t
 
