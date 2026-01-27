@@ -10,9 +10,9 @@ Key Components and Features
 
 Usage and Benefits
 
-*     Anywhere Access: Delivers applications regardless of the operating system.
-*     Security: Protects against data leakage with secure, isolated user sessions.
-*     Management: Simplifies administration through a single, centralized web console. 
+Anywhere Access: Delivers applications regardless of the operating system.
+Security: Protects against data leakage with secure, isolated user sessions.
+Management: Simplifies administration through a single, centralized web console. 
     
 * Citrix StoreFront: Manages enterprise stores and authenticates users.
 
