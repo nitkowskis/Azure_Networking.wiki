@@ -7,6 +7,14 @@ Key Components and Features
 * Delivery Controller: The central management component for managing user access and site optimization.
 
 * Virtual Delivery Agent (VDA): Installed on servers/workstations to enable application/desktop virtualization.
+
+---
+
+Usage and Benefits
+
+*     Anywhere Access: Delivers applications regardless of the operating system.
+*     Security: Protects against data leakage with secure, isolated user sessions.
+*     Management: Simplifies administration through a single, centralized web console. 
     
 * Citrix StoreFront: Manages enterprise stores and authenticates users.
 
