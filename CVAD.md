@@ -2,15 +2,14 @@
 is a comprehensive virtualization solution that delivers secure, remote access to virtual applications and desktops on any device. It supports hybrid, on-premises, or cloud-based (DaaS) deployments, providing centralized management of workloads and enhancing security with features like user session recording and granular controls. 
 Key Components and Features
 
-FlexCast Management Architecture (FMA): A unified architecture used for on-premises, cloud, or hybrid setups.
-    
+* FlexCast Management Architecture (FMA): A unified architecture used for on-premises, cloud, or hybrid setups.
 
-Delivery Controller: The central management component for managing user access and site optimization.
+* Delivery Controller: The central management component for managing user access and site optimization.
+
+* Virtual Delivery Agent (VDA): Installed on servers/workstations to enable application/desktop virtualization.
     
-Virtual Delivery Agent (VDA): Installed on servers/workstations to enable application/desktop virtualization.
-    
-Citrix StoreFront: Manages enterprise stores and authenticates users.
-    
-Security: Includes HDX encryption, SSL/TLS ciphers, and robust authentication.
-    
-Deployment Options: Available as a traditional on-premises solution (including Long Term Service Release - LTSR) or as a cloud-based service
+* Citrix StoreFront: Manages enterprise stores and authenticates users.
+
+* Security: Includes HDX encryption, SSL/TLS ciphers, and robust authentication.
+
+* Deployment Options: Available as a traditional on-premises solution (including Long Term Service Release - LTSR) or as a cloud-based service
