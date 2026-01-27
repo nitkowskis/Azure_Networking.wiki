@@ -3,9 +3,7 @@ is a comprehensive virtualization solution that delivers secure, remote access t
 Key Components and Features
 
 * FlexCast Management Architecture (FMA): A unified architecture used for on-premises, cloud, or hybrid setups.
-
 * Delivery Controller: The central management component for managing user access and site optimization.
-
 * Virtual Delivery Agent (VDA): Installed on servers/workstations to enable application/desktop virtualization.
 
 ---
