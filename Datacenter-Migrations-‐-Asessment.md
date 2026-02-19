@@ -9,6 +9,12 @@ https://learn.microsoft.com/en-us/azure/migrate/discovery-methods-modes?view=mig
 * Discovery using import
 * Discovery of Arc enabled servers and SQL instances.
 
+## Set up an appliance for physical servers
+[Azure Migrate Appliance](https://learn.microsoft.com/en-us/azure/migrate/how-to-set-up-appliance-physical?view=migrate)
+Download the installer script
+
+In 2: Download Azure Migrate appliance, select Download.
+
 ## Supported workloads for appliance-based discovery
 
 Ensure that software inventory is enabled before initiating workload discovery. Azure Migrate supports the following workloads with appliance-based discovery:
