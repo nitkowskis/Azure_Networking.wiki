@@ -174,6 +174,5 @@ Required post-migration deliverables:
 | Optimize   | Cost + Performance         | Efficient spend        |
 | Secure     | Identity + Threat          | Reduced risk           |
 | Modernize  | PaaS + Automation          | Cloud-native value     |
-```
 
-If you'd like, I can also convert this into a polished client-ready PDF outline or executive summary version.
+```
