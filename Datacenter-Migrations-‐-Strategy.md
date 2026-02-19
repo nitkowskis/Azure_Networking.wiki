@@ -1,11 +1,11 @@
-```markdown
+
 # How to Migrate Servers to Microsoft Azure
 
 Migrating servers to **Microsoft Azure** can be straightforward if you follow a structured approach. Below is a practical, enterprise-ready roadmap.
 
 ---
 
-1️⃣ # Assess Your Current Environment
+1️⃣ Assess Your Current Environment
 
 Start with discovery and readiness planning.
 
