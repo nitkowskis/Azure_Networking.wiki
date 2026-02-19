@@ -5,7 +5,7 @@ Migrating servers to **Microsoft Azure** can be straightforward if you follow a 
 
 ---
 
-1️⃣ Assess Your Current Environment
+1️⃣ # Assess Your Current Environment
 
 Start with discovery and readiness planning.
 
@@ -28,7 +28,7 @@ Start with discovery and readiness planning.
 
 ---
 
-2️⃣ Define Migration Strategy (The 6 R’s)
+2️⃣ # Define Migration Strategy (The 6 R’s)
 
 For each workload, decide:
 
@@ -45,7 +45,7 @@ Most infrastructure-first migrations start with **Rehost**.
 
 ---
 
-3️⃣ Prepare Azure Landing Zone
+3️⃣ # Prepare Azure Landing Zone
 
 Before migrating servers, build a proper foundation.
 
@@ -65,7 +65,7 @@ If enterprise-scale, use:
 
 ---
 
-4️⃣ Migrate Servers (Replication & Cutover)
+4️⃣ # Migrate Servers (Replication & Cutover)
 
 ### Tool: Azure Site Recovery
 
@@ -88,7 +88,7 @@ Used for VM replication and migration.
 
 ---
 
-5️⃣ Post-Migration Optimization
+5️⃣ # Post-Migration Optimization
 
 After migration:
 
@@ -107,7 +107,7 @@ After migration:
 
 ---
 
-6️⃣ Optional Modernization Path
+6️⃣ # Optional Modernization Path
 
 After lift-and-shift:
 
@@ -124,7 +124,7 @@ On-Prem → Azure Migrate Discovery → Azure Site Recovery Replication → Azur
 
 ---
 
-# Example Migration Timeline (Mid-Size Org)
+# # Example Migration Timeline (Mid-Size Org)
 
 | Week | Activity |
 |------|----------|
@@ -136,7 +136,7 @@ On-Prem → Azure Migrate Discovery → Azure Site Recovery Replication → Azur
 
 ---
 
-# Common Pitfalls to Avoid
+# # Common Pitfalls to Avoid
 
 - ❌ Migrating without right-sizing
 - ❌ Ignoring dependency mapping
