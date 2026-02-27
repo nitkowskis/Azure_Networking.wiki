@@ -121,6 +121,11 @@ save ns config
 
 ---
 
+<img width="836" height="524" alt="image" src="https://github.com/user-attachments/assets/2a067052-2548-4cbd-a733-5d2b5889d1f4" />
+
+
+---
+
 ## NetScaler on Azure
 
 <img width="736" height="524" alt="image" src="https://github.com/user-attachments/assets/0cd627fe-40b5-42ec-b72a-b7cbd897fc56" />
