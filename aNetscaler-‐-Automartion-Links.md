@@ -10,7 +10,7 @@ https://github.com/netscaler/automation-toolkit
 
 ---
 
-# NetScaler-automation-toolkit Collection
+# NetScaler-Automation-toolkit Collection
 
 https://github.com/topics/netscaler-automation-toolkit
 
