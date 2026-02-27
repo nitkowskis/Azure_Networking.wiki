@@ -132,4 +132,4 @@ save ns config
 
 ## Citrix DaaS POC
 
-<img width="524" height="1036" alt="image" src="https://github.com/user-attachments/assets/1526b4db-9d11-4d3e-ad48-7bc043681bd4" />
+<img width="524" height="736" alt="image" src="https://github.com/user-attachments/assets/1526b4db-9d11-4d3e-ad48-7bc043681bd4" />
