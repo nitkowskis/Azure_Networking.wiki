@@ -123,8 +123,8 @@ save ns config
 
 ## NetScaler on Azure
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/0cd627fe-40b5-42ec-b72a-b7cbd897fc56" />
+<img width="1136" height="1024" alt="image" src="https://github.com/user-attachments/assets/0cd627fe-40b5-42ec-b72a-b7cbd897fc56" />
 
 ## Citrix DaaS POC
 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/1526b4db-9d11-4d3e-ad48-7bc043681bd4" />
+<img width="524" height="1036" alt="image" src="https://github.com/user-attachments/assets/1526b4db-9d11-4d3e-ad48-7bc043681bd4" />
