@@ -125,4 +125,10 @@ nslookup daas.example.com
 * Monitor **GSLB services** regularly
 * Consider **Azure Front Door** or **Global Traffic Manager (GTM)** for cloud-native GSLB if fully in Azure
 
+---
+## Sample GSLB Image for DaaS
+
+<img width="836" height="524" alt="image" src="https://github.com/user-attachments/assets/c6ce44fa-98f0-457e-a26f-f657202d7493" />
+
+
 
