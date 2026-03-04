@@ -1,5 +1,4 @@
-# ```markdown
-## Why Stan Nitkowski Is the Right Fit for Your Culture
+# Why Stan Nitkowski Is the Right Fit for Your Culture
 
 Stan Nitkowski embodies a culture of ownership, accountability, and client-first leadership. He thrives in environments where collaboration, innovation, and execution excellence matter—and consistently raises the bar for the teams around him.
 
